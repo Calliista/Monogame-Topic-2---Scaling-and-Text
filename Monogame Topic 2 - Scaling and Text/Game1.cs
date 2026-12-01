@@ -54,12 +54,12 @@ namespace Monogame_Topic_2___Scaling_and_Text
 
         protected override void Draw(GameTime gameTime)
         {
-            GraphicsDevice.Clear(Color.Black);
+            GraphicsDevice.Clear(Color.Aquamarine);
 
             // TODO: Add your drawing code here
             _spriteBatch.Begin();
 
-            _spriteBatch.Draw(rectangleTexture, new Rectangle(0, 350, 800, 600), Color.AliceBlue);
+            _spriteBatch.Draw(rectangleTexture, new Rectangle(0, 350, 800, 600), Color.Lavender);
 
             _spriteBatch.Draw(rectangleTexture, new Rectangle(200, 250, 400, 200), Color.SaddleBrown);
 
