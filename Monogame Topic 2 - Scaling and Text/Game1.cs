@@ -89,7 +89,7 @@ namespace Monogame_Topic_2___Scaling_and_Text
             _spriteBatch.Draw(circleTexture, new Rectangle(390, 200, 25, 20), Color.CornflowerBlue);
             _spriteBatch.Draw(circleTexture, new Rectangle(390, 120, 25, 20), Color.LightBlue);
 
-            _spriteBatch.DrawString(textFont, "3", new Vector2(390, 230), Color.CornflowerBlue);
+            _spriteBatch.DrawString(textFont, "3", new Vector2(390, 230), Color.HotPink);
 
             _spriteBatch.End();
 
